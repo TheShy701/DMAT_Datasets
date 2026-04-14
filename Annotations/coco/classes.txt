@@ -1,0 +1,10 @@
+camera_IR
+battery_STO
+battery_SLOT
+wheel_RW
+satellite_MI
+circuit_BOARD
+wheel_GMB
+battery_RTG
+camera_X
+satellite_RS
